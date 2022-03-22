@@ -18,8 +18,8 @@ D'autres ressources sont disponible sur ce projet :
 
 
 
-**Auteur.e.s de ces documents **
-Ochs, Magalie, LIS
+### Auteur.e.s de ces documents
+* _Ochs, Magalie, LIS
 * _Siegel, Anne, IRISA_
 * _Basseville, Michèle, IRISA_
 * _Ozturk, Meltem, LAMSADE_
