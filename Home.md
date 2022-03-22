@@ -12,7 +12,7 @@ Nous vous proposons plus particulièrement deux documents :
 * un document concernant plus particulièrement des indicateurs **qualitatifs**. Ce document décrit comment mettre en place un questionnaire pour analyser différents phénomènes au sein d’un laboratoire en lien avec la parité et contient un questionnaire que vous pouvez utiliser. Ce document est intitulé  “_Indicateurs et mesures de parité : Enquête qualitative_”.
 
 D'autres ressources sont disponible sur ce projet : 
-- 
+- Présentation ppt des documents pour mener une analyse quantitative et qualitative au sein d'un laboratoire : "_Presentation generale - Atelier INS2I Indicateurs et Mesures de Parité - Mars 2022.pdf_"
 - 
 - 
 
