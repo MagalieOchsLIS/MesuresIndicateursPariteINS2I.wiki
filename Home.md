@@ -20,20 +20,20 @@ D'autres ressources sont disponible sur ce projet :
 
 **Auteur.e.s de ces documents **
 Ochs, Magalie, LIS
-Siegel, Anne, IRISA
-Basseville, Michèle, IRISA
-Ozturk, Meltem, LAMSADE
-Grangeon, Nathalie, LIMOS
-Cazeneuve, Camille, LAAS
-Caplier Alice, GIPSA
-Chambon, Sylvie, IRIT
-Pinel-Sauvagnat, Karen
-Dhenaut, Christophe
-Touzet, Hélène, CRIStAL
-Coutrix, Céline, LIG
-Revol, Nathalie, LIP
-Lang, Jérôme, LAMSADE
-Troccaz, Jocelyne, TIMC
-Hernandez, Nathalie, IRIT
-Marçal de Oliveira, Káthia, LAMIH
-Tzompanaki, Aikaterini, ETIS
+* _Siegel, Anne, IRISA_
+* _Basseville, Michèle, IRISA_
+* _Ozturk, Meltem, LAMSADE_
+* _Grangeon, Nathalie, LIMOS_
+* _Cazeneuve, Camille, LAAS_
+* _Caplier Alice, GIPSA_
+* _Chambon, Sylvie, IRIT_
+* _Pinel-Sauvagnat, Karen_
+* _Dhenaut, Christophe_
+* _Touzet, Hélène, CRIStAL_
+* _Coutrix, Céline, LIG_
+* _Revol, Nathalie, LIP_
+* _Lang, Jérôme, LAMSADE_
+* _Troccaz, Jocelyne, TIMC_
+* _Hernandez, Nathalie, IRIT_
+* _Marçal de Oliveira, Káthia, LAMIH_
+* _Tzompanaki, Aikaterini, ETIS_
