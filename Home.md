@@ -11,6 +11,8 @@ Nous vous proposons plus particulièrement deux documents :
 
 * un document concernant plus particulièrement des indicateurs **qualitatifs**. Ce document décrit comment mettre en place un questionnaire pour analyser différents phénomènes au sein d’un laboratoire en lien avec la parité et contient un questionnaire que vous pouvez utiliser. Ce document est intitulé  “_Indicateurs et mesures de parité : Enquête qualitative_”.
 
+* Un fichier contenant le questionnaire (limesurvey_survey_questionnaire_a_importer) qui peut être importer directement dans limesurvey lors de la création du questionnaire
+
 D'autres ressources sont disponible sur ce projet : 
 - Présentation ppt des documents pour mener une analyse quantitative et qualitative au sein d'un laboratoire : "_Presentation generale - Atelier INS2I Indicateurs et Mesures de Parité - Mars 2022.pdf_"
 - Sujet de stage que nous avons diffusé pour recruter un.e stagiaire pour nous aider dans les analyses (avec profil des candidat.e.s, listes de diffusion possible, ...) : "_Sujet de Stage - Recherche Action - Analyse qualitative et quantitative des freins à la parité_"
