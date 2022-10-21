@@ -17,6 +17,7 @@ D'autres ressources sont disponible sur ce projet :
 - Présentation ppt des documents pour mener une analyse quantitative et qualitative au sein d'un laboratoire : "_Presentation generale - Atelier INS2I Indicateurs et Mesures de Parité - Mars 2022.pdf_"
 - Sujet de stage que nous avons diffusé pour recruter un.e stagiaire pour nous aider dans les analyses (avec profil des candidat.e.s, listes de diffusion possible, ...) : "_Sujet de Stage - Recherche Action - Analyse qualitative et quantitative des freins à la parité_"
 
+Les ressource proposées regroupent des indicateurs de parité au niveau global du laboratoire. Au **niveau individuel**, les biais de genre peuvent être mesurés à travers le test d'association implicite (IAT) proposé ici : https://implicit.harvard.edu/implicit/
 
 ### Auteur.e.s de ces documents
 * _Ochs, Magalie, LIS
